@@ -9,6 +9,7 @@
 | 立地 | 毎週木曜 13:00 | `reports/location/` |
 
 - `CLAUDE.md` — 役割定義（担当業務 / 自律範囲 / エスカレーション基準 / 良い仕事の定義）
+- `docs/roadmap.md` — 開業の順番と「現在の段階」。**最初に見るファイル**
 - `docs/pre-opening-checklist.md` — 開業前チェックリスト（法令・人事・保険診療・リスク）
 - `prompts/` — 各トラックの実行手順書
 - `reports/` — 週次レポートの蓄積先
